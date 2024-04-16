@@ -3,6 +3,10 @@ Eine portable Anwendung, mit der man Mäher des Herstellers Positec von einem De
 Dazu gehören die Marken Worx Landroid, Kress Mission, Landxcape und Ferrex Smartmower.
 Weiterhin ist eine rudimentäre Unterstützung für Worx Vision und Kress RTK animplementiert.
 
+## Support
+Dieses Projekt wird vorrangig über das Roboter-Forum supportet.
+Bei Fragen, Anmerkungen oder Bedarf an Untertützung ist das entsprechendem Thema [Alternative App für Worx, Kress und Landxcape](https://www.roboter-forum.com/threads/alternative-app-fuer-worx-kress-und-landxcape.67392) erste Anlaufstelle.
+
 ## Installation
 Voraussetzung ist die Installation der .NET Runtime 8 auf dem Desktop-System. Hinweise dazu bitte direkt bei Microsoft [Download .NET 8.0](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) nachlesen.
 
@@ -11,10 +15,10 @@ Unter Windows x64 kann die Anwendung über Doppelklick auf die `AvaDeskApp.exe` 
 Einige Betriebssysteme warnen oder verhindern den Start der AvaDeskApp. Unter Windows dann trotzdem ausführen wählen und unter Mac OS Einstellungen > Datenschutz & Sicherheit > Entwickler-Werkzeuge - das Programm `Terminal.app` als Ausnahme hinzufügen.
 
 ## Anmeldung
-Für die Anmeldung wird ein Email-basierter Account benötigt. Ein Login über einen Social-Media-Platform wird nicht unterstützt.
-Man wählt die entsprechende API anhand seiner Mäher-Marke aus und gibt die bei der Smartphone-App verwendete Email und das passende Kennwort ein. Von der App werden nur API und Email gespeichert. Über die API wird ein Token generiert mit dem weitere Anmeldungen danach erfolgen. Als Speicherort dient der Unterordner _Data_.
-## Kleiner Überblick
+Für die Anmeldung wird ein Email-basierter Account benötigt. Ein Login über eine Social-Media-Platform wird nicht unterstützt.
+Man wählt die entsprechende API anhand seiner Mäher-Marke aus und gibt die bei der Smartphone-App verwendete Email und das zugehörige Kennwort ein. Von der App werden nur API und Email gespeichert. Über die API wird ein Token generiert mit dem weitere Anmeldungen erfolgen. Als Speicherort dient der Unterordner _Data_.
 
+## Kleiner Überblick
 | Tab / Register | Beschreibung |
 | --- | --- |
 | ![Status-Tab](Images/Status.webp) | Hier werden die vom Mäher gelieferten Informationen anschaulich dargestellt. Die Rohdaten sieht man übrigens im Tab **_Mqtt_**.<br /> Der Zeitpunkt der letzten Aktualisierung wird unterhalb des Mähers angezeigt. Eine Aktualisierung kann über den Button **_Poll_** angestoßen werden.<br/> Es wird die _Mähzeit_ seit dem letzten Messerwechsel angezeigt. Mit dem Button **_Setze 0_** erfolgt ein Rücksetzen auf das aktuelle Datum (gemerkt in der Cloud).<br/>Die Zeile Statisik enthält die Gesamtwerte von Distanz und Arbeits-/Mähdauer.<br/>Die Buttons **_Start_**, **_Stopp_** und **_Heim_** dienen zur Steuerung des Mähers. Weitere Funktionen sind ggf. über den Button <img src="Images/Menu.webp" height=16 style="background-color:black"/> verfügbar.|
