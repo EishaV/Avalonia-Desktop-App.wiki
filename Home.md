@@ -12,7 +12,7 @@ Voraussetzung ist die Installation der .NET Runtime 8 auf dem Desktop-System. Hi
 
 Die ZIP-Datei aus dem [Release-Bereich](https://github.com/EishaV/Avalonia-Desktop-App/releases) muss in einem für den Nutzer schreibbaren Ordner entpackt werden. In den Unterordnern Data, Trace und Plugins werden Anmelde-Daten, Protokolle usw. abgelegt.
 Unter Windows x64 kann die Anwendung über Doppelklick auf die `AvaDeskApp.exe` gestartet werden. Für andere Betriebssysteme einschließlich Windows x86/ARM muss über eine Konsole die Anwendung mittels `dotnet AvaDeskApp.dll` ausgeführt werden.
-Einige Betriebssysteme warnen oder verhindern den Start der AvaDeskApp. Unter Windows dann trotzdem ausführen wählen und unter macOS Einstellungen > Datenschutz & Sicherheit > Entwickler-Werkzeuge - das Programm `Terminal.app` als Ausnahme hinzufügen. Siehe auch [Tutorial macOS von MGFirewater](https://github.com/EishaV/Avalonia-Desktop-App/wiki/Tutorial-MAC-OS-von-MGFirewater)
+Einige Betriebssysteme warnen oder verhindern den Start der AvaDeskApp. Unter Windows dann trotzdem ausführen wählen und unter macOS Einstellungen > Datenschutz & Sicherheit > Entwickler-Werkzeuge - das Programm `Terminal.app` als Ausnahme hinzufügen. Siehe auch [Tutorial macOS von MGFirewater](https://github.com/EishaV/Avalonia-Desktop-App/wiki/Tutorial-macOS-von-MGFirewater)
 
 ## Anmeldung
 Für die Anmeldung wird ein Email-basierter Account benötigt. Ein Login über eine Social-Media-Platform wird nicht unterstützt.
