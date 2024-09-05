@@ -36,7 +36,7 @@ Diese Befehlszeile für den Start kannst du im Weiteren mit der Pfeil-Nach-Oben-
 ![image](https://github.com/user-attachments/assets/7b8995d1-2202-4d41-8f19-cb5c28497854)
   
 9. In der AvaApp siehst du jetzt ein Bild deines Mähers. Darüber findest du den Reiter Konfiguration, dort kannst du ganz unten u.a. das Drehmoment anpassen.  
-![image](https://github.com/user-attachments/assets/a2b47b4d-0fbb-4f1c-bc24-d775eea796d9)
+![image](https://github.com/user-attachments/assets/781d3f40-2e91-4ac1-bce4-4f8e86253e31)
   
 _**Ein abschließender Hinweis:**_  
 Dein Mac merkt sich die von dir erteilten Sonderfreigaben. Du kannst ab dem 2. Start, die AvaApp ganz einfach über das Programm Terminal öffnen und musst im Terminal auch nur noch 1-mal deine individuelle Befehlszeile einfügen und ausführen, damit die AvaApp startet!
