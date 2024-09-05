@@ -24,12 +24,11 @@ Das Programm findest du unter Programme/Dienstprogramme.
 Die Platzhalter, mit deinem Usernamen und der aktuellen Version der AvaApp ersetzen!  
 (z.B. dotnet /Users/matthias/Downloads/AvaDeskApp.V1.0.19.Net8/AvaDeskApp.dll)
 und per Return (Enter) starten.  
-Diese Befehlszeile für den Start kannst du im Weiteren mit der Pfeil-Nach-Oben-Taste wieder hervorholen.
-  
+Diese Befehlszeile für den Start kannst du im Weiteren mit der Pfeil-Nach-Oben-Taste wieder hervorholen.  
 ![image](https://github.com/user-attachments/assets/6ed3f7fb-c29a-48cd-ad37-0433d9cffb0c)
   
 5. Jetzt kommt die Meldung: Das Programm kann nicht gestartet werden, weil die Datei XY nicht von einem zertifizierten Entwickler stammt.  
-6. Dazu jetzt wieder in die Systemeinstellungen ins Menü _Datenschutz & Sicherheit_ wechseln und den Button `Trotzdem erlauben` suchen und bestätigten.  
+6. Dazu jetzt wieder in die Systemeinstellungen ins Menü _Datenschutz & Sicherheit_ wechseln und den Button _Trotzdem&nbsp;erlauben_ suchen und bestätigten.  
 ![image](https://github.com/user-attachments/assets/770df7f3-040a-460b-9492-c909aaa9c294)
   
 7. Die Punkte Nr. 4-6 so lange wiederholen, bis alle Programmbibliotheken zugelassen sind (3-4mal, wenn ich mich recht erinnere) und die AvaApp ohne Fehlermeldung startet.
