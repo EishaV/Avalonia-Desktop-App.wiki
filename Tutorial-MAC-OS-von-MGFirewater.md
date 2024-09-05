@@ -1,8 +1,8 @@
 **Du benötigst:​**  
-Die net8 Laufzeitumgebung von Microsoft für MacOS
+Die net8 Laufzeitumgebung von Microsoft für macOS
 Entweder für die älteren Mac mit Intel-Prozessor  
 https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.401-macos-x64-installer  
-Oder für die aktuellen Mac mit m-Prozessor  
+Oder für die aktuellen Mac mit Mx-Prozessor  
 https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-8.0.401-macos-arm64-installer  
  
 Die aktuelle AvaApp, diese findest du auf GitHub unter
@@ -21,17 +21,18 @@ Das Programm findest du unter Programme/Dienstprogramme.
   
 4. Jetzt das Programm Terminal starten und folgenden Befehl eintippen:  
 `dotnet /Users/<Username>/Downloads/AvaDeskApp.<Version>.Net8/AvaDeskApp.dll`  
-Die Platzhalter, mit deinem Usernamen und der aktuellen Versionsnummer der AvaApp ersetzen!  
+Die Platzhalter, mit deinem Usernamen und der aktuellen Version der AvaApp ersetzen!  
 (z.B. dotnet /Users/matthias/Downloads/AvaDeskApp.V1.0.19.Net8/AvaDeskApp.dll)
 und per Return (Enter) starten.  
-Diese Befehlszeile für den Start der AvaApp kannst du im weiteren mit der Pfeil-Nach-Oben-Taste wieder hervorholen.  
+Diese Befehlszeile für den Start kannst du im Weiteren mit der Pfeil-Nach-Oben-Taste wieder hervorholen.
+  
 ![image](https://github.com/user-attachments/assets/6ed3f7fb-c29a-48cd-ad37-0433d9cffb0c)
   
 5. Jetzt kommt die Meldung: Das Programm kann nicht gestartet werden, weil die Datei XY nicht von einem zertifizierten Entwickler stammt.  
-6. Dazu jetzt wieder in die Systemeinstellungen ins Menü Datenschutz & Sicherheit wechseln und den Button Trotzdem erlauben suchen und bestätigten (ggf. mit Passwort)  
+6. Dazu jetzt wieder in die Systemeinstellungen ins Menü _Datenschutz & Sicherheit_ wechseln und den Button `Trotzdem erlauben` suchen und bestätigten.  
 ![image](https://github.com/user-attachments/assets/770df7f3-040a-460b-9492-c909aaa9c294)
   
-7. Die Punkte Nr. 4-6 so lange wiederholen, bis alle AvaApp Programmbibliotheken zugelassen sind. 3-4mal, wenn ich mich recht erinnere und die AvaApp sich ohne Fehlermeldung öffnet.
+7. Die Punkte Nr. 4-6 so lange wiederholen, bis alle Programmbibliotheken zugelassen sind (3-4mal, wenn ich mich recht erinnere) und die AvaApp ohne Fehlermeldung startet.
 8. In der AvaApp oben links auf das Männchen klicken und für einen Worx Rasenmäher die API WX auswählen, die Mailadresse unter welcher der Mäher bei Worx registriert ist und das dazugehörige Passwort eingeben und auf Anmelden klicken.  
 ![image](https://github.com/user-attachments/assets/7b8995d1-2202-4d41-8f19-cb5c28497854)
   
